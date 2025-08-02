@@ -1,3 +1,17 @@
+// Documentation Section
+
+/*
+File Name : Lab 27
+Author : Hamza Alsayed Almradny
+Version : V.1
+Purpose : Pattern like right angle triangle with number increase by 1.
+Date : 24/7/2025
+*/
+
+
+
+
+
 #include <iostream> 
 using namespace std;
 
